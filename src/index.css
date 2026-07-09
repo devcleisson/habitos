@@ -1,0 +1,42 @@
+:root {
+  --paper: #FAF6F2;
+  --paper-card: #FFFFFF;
+  --ink: #2B2230;
+  --ink-soft: #756B78;
+  --plum: #6B4058;
+  --plum-bright: #8C5877;
+  --sage: #7C9473;
+  --sage-bright: #96AF8C;
+  --line: #EAE1DC;
+  --danger: #B2503F;
+
+  --font-display: "Fraunces", Georgia, serif;
+  --font-body: "Inter", system-ui, sans-serif;
+}
+
+* { box-sizing: border-box; }
+html, body { margin: 0; padding: 0; }
+
+body {
+  background: var(--paper);
+  color: var(--ink);
+  font-family: var(--font-body);
+  min-height: 100vh;
+  -webkit-font-smoothing: antialiased;
+}
+
+#root {
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  padding: 40px 20px;
+}
+
+button { font-family: inherit; }
+
+button:focus-visible,
+input:focus-visible,
+select:focus-visible {
+  outline: 2px solid var(--plum);
+  outline-offset: 2px;
+}
